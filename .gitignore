@@ -10,3 +10,5 @@ boston/.floo
 boston/.flooignore
 
 boston/.sublime-project
+config.bat
+node_modules
